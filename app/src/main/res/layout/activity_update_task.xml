@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Update Task"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+
+        <EditText
+            android:id="@+id/et_update_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Task title"
+            android:inputType="text"
+            android:layout_marginBottom="16dp" />
+
+
+        <EditText
+            android:id="@+id/et_update_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Due date (e.g. Aug 30, 2025)"
+            android:inputType="date"
+            android:layout_marginBottom="16dp" />
+
+
+        <Spinner
+            android:id="@+id/spinner_update_priority"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp" />
+
+
+        <Button
+            android:id="@+id/btn_update_task"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update"
+            android:backgroundTint="#C84E3F"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btn_delete_task"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete"
+            android:backgroundTint="#C84E3F"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>
